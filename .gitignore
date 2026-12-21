@@ -1,0 +1,5 @@
+.DS_Store
+# Prospect data and drafts stay local (this repo is public)
+pipeline/
+reports/
+*.zip
